@@ -1,7 +1,9 @@
 class Person:
-    pass
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
 
-P1 = Person()
+P1 = Person("Kavin", 30)
 P2 = Person()
 
 print(P1)
