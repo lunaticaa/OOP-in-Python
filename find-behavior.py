@@ -10,3 +10,6 @@ class Person:
 
 P1 = Person("Kevin", 30)
 P1.introduce()
+P1.birthday()
+
+P1.introduce()
