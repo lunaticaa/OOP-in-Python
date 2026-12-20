@@ -16,3 +16,8 @@ people = [
 
 for person in people:
     person.introduce()
+    
+for person in people:
+    person.birthday()
+for person in people:
+    person.introduce()
