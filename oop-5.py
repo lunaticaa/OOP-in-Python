@@ -16,5 +16,8 @@ print(p2.name, p2.age)
 print(person.species)
 print(p1.species) #intance attribute
 print(p2.species) #human
+person.species = "robot"
+print(p1.species)
+print(p2.species)
 
 print(person.count_created)
