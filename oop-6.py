@@ -12,3 +12,7 @@ p1 = person("eshak", 34)
 p2 = person("madison", 21)
 
 print(p1)
+print(p2)
+
+People = [p1, p2]
+print(People)
