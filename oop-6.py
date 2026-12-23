@@ -16,3 +16,7 @@ print(p2)
 
 People = [p1, p2]
 print(People)
+
+s = "Kevin\nin"
+print(s)
+print(repr(s))
