@@ -5,6 +5,9 @@ class person:
 
     def __str__(self):
         return f"{self.name} ({self.age})"
+
+    def __repr__(self):
+        return f"person(name= {self.name!r}, age={self.age})"
 p1 = person("eshak", 34)
 p2 = person("madison", 21)
 
