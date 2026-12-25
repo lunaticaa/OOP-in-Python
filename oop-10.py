@@ -13,8 +13,8 @@ animal1.speak()
 
 
 class Dog(Animal):
-    pass
-
+    def speak(self):
+        print(f"{self.name} barks")
 dog1 = Dog("jessy", 6)
 dog1.describe()
 dog1.speak()
