@@ -18,3 +18,11 @@ class Dog(Animal):
 dog1 = Dog("jessy", 6)
 dog1.describe()
 dog1.speak()
+
+class Cat(Animal):
+    def speak(self):
+        print(f"{self.name} Meow")
+
+cat1 = Cat("jishy",4)
+cat1.describe()
+cat1.speak()
